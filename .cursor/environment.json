@@ -1,4 +1,5 @@
 {
+  "baseInstall": "[ ! -d '/agent/repos/cautious-octo-fishstick' ] || cd '/agent/repos/cautious-octo-fishstick' || exit $?\nbash .cursor/base-install.sh",
   "install": "[ ! -d '/agent/repos/cautious-octo-fishstick' ] || cd '/agent/repos/cautious-octo-fishstick' || exit $?\nbash .cursor/install.sh",
   "start": "[ ! -d '/agent/repos/cautious-octo-fishstick' ] || cd '/agent/repos/cautious-octo-fishstick' || exit $?\nbash .cursor/start.sh",
   "ports": [
